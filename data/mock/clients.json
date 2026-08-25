@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cli_01",
+    "name": "Sarah Jenkins",
+    "email": "sarah.j@aethersystems.io",
+    "company": "Aether Systems",
+    "status": "Active",
+    "createdAt": "2024-01-15T09:00:00.000Z",
+    "notes": "Enterprise cloud observability platform. Looking for quarterly sprint extensions for their developer console.",
+    "phone": "+1 (415) 555-0142",
+    "website": "https://aethersystems.io",
+    "totalBilled": 54000,
+    "activeProjectsCount": 2
+  },
+  {
+    "id": "cli_02",
+    "name": "Alex Vance",
+    "email": "alex@kinetics.ai",
+    "company": "Kinetics AI",
+    "status": "Active",
+    "createdAt": "2024-02-01T14:30:00.000Z",
+    "notes": "AI model playground rebrand and marketing site architecture. Fast turnaround required.",
+    "phone": "+1 (650) 555-0198",
+    "website": "https://kinetics.ai",
+    "totalBilled": 28000,
+    "activeProjectsCount": 1
+  },
+  {
+    "id": "cli_03",
+    "name": "Dr. Rachel Sterling",
+    "email": "rachel@synthesishealth.com",
+    "company": "Synthesis Health",
+    "status": "Active",
+    "createdAt": "2024-02-18T11:15:00.000Z",
+    "notes": "Clinical telemetry UX and patient onboarding portal. FDA compliant design guidelines.",
+    "phone": "+1 (212) 555-0177",
+    "website": "https://synthesishealth.com",
+    "totalBilled": 42000,
+    "activeProjectsCount": 1
+  },
+  {
+    "id": "cli_04",
+    "name": "Liam Gallagher",
+    "email": "liam@loomprotocol.xyz",
+    "company": "Loom Protocol",
+    "status": "Lead",
+    "createdAt": "2024-03-02T16:45:00.000Z",
+    "notes": "DeFi lending protocol needing brand redesign and dApp interface sprint. Discovery call completed.",
+    "phone": "+1 (312) 555-0129",
+    "website": "https://loomprotocol.xyz",
+    "totalBilled": 0,
+    "activeProjectsCount": 1
+  },
+  {
+    "id": "cli_05",
+    "name": "Marcus Kane",
+    "email": "marcus@prismrobotics.tech",
+    "company": "Prism Robotics",
+    "status": "Past",
+    "createdAt": "2023-10-10T10:00:00.000Z",
+    "notes": "Autonomous warehouse robotics telemetry interface. Initial MVP delivered successfully.",
+    "phone": "+1 (206) 555-0163",
+    "website": "https://prismrobotics.tech",
+    "totalBilled": 32000,
+    "activeProjectsCount": 0
+  },
+  {
+    "id": "cli_06",
+    "name": "Elena Rostova",
+    "email": "elena@vektorcap.vc",
+    "company": "Vektor Capital",
+    "status": "Active",
+    "createdAt": "2024-02-28T13:20:00.000Z",
+    "notes": "Venture fund portfolio portal and LP dashboard design system.",
+    "phone": "+1 (617) 555-0185",
+    "website": "https://vektorcap.vc",
+    "totalBilled": 18000,
+    "activeProjectsCount": 1
+  }
+]

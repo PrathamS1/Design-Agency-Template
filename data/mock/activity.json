@@ -1,0 +1,47 @@
+[
+  {
+    "id": "act_01",
+    "type": "onboarding_submitted",
+    "title": "Onboarding Completed",
+    "description": "Elena Rostova (Vektor Capital) completed onboarding questionnaire for Vektor LP Dashboard.",
+    "timestamp": "2024-03-02T15:20:00.000Z",
+    "clientId": "cli_06",
+    "projectId": "prj_02"
+  },
+  {
+    "id": "act_02",
+    "type": "invoice_paid",
+    "title": "Invoice Paid ($28,000)",
+    "description": "Kinetics AI marked INV-2024-002 as paid via Wire Transfer.",
+    "timestamp": "2024-02-28T16:00:00.000Z",
+    "clientId": "cli_02",
+    "invoiceId": "inv_02"
+  },
+  {
+    "id": "act_03",
+    "type": "invoice_sent",
+    "title": "Invoice Sent ($42,000)",
+    "description": "INV-2024-003 sent to Dr. Rachel Sterling (Synthesis Health).",
+    "timestamp": "2024-02-25T14:10:00.000Z",
+    "clientId": "cli_03",
+    "invoiceId": "inv_03"
+  },
+  {
+    "id": "act_04",
+    "type": "status_changed",
+    "title": "Project Moved to Review",
+    "description": "Synthesis Clinical Telemetry Portal moved to Review milestone.",
+    "timestamp": "2024-02-24T18:30:00.000Z",
+    "clientId": "cli_03",
+    "projectId": "prj_04"
+  },
+  {
+    "id": "act_05",
+    "type": "project_created",
+    "title": "New Project Created",
+    "description": "Loom Protocol Brand & dApp Redesign project created with shareable onboarding link.",
+    "timestamp": "2024-03-04T10:00:00.000Z",
+    "clientId": "cli_04",
+    "projectId": "prj_01"
+  }
+]

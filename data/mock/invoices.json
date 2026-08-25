@@ -1,0 +1,195 @@
+[
+  {
+    "id": "inv_01",
+    "clientId": "cli_01",
+    "clientName": "Sarah Jenkins",
+    "clientCompany": "Aether Systems",
+    "clientEmail": "sarah.j@aethersystems.io",
+    "projectId": "prj_05",
+    "projectName": "Aether Cloud Design System v2",
+    "invoiceNumber": "INV-2024-001",
+    "issueDate": "2024-01-22",
+    "dueDate": "2024-02-22",
+    "lineItems": [
+      {
+        "id": "li_01",
+        "description": "Design Token Architecture & Variable Setup (Sprint 1)",
+        "qty": 1,
+        "rate": 18000,
+        "amount": 18000
+      },
+      {
+        "id": "li_02",
+        "description": "Figma Enterprise Component Library Sync",
+        "qty": 1,
+        "rate": 17000,
+        "amount": 17000
+      }
+    ],
+    "subtotal": 35000,
+    "taxRate": 0,
+    "taxAmount": 0,
+    "total": 35000,
+    "status": "Paid",
+    "paidAt": "2024-02-10",
+    "notes": "Thank you for your business. Payment received via Wire Transfer."
+  },
+  {
+    "id": "inv_02",
+    "clientId": "cli_02",
+    "clientName": "Alex Vance",
+    "clientCompany": "Kinetics AI",
+    "clientEmail": "alex@kinetics.ai",
+    "projectId": "prj_03",
+    "projectName": "Kinetics Neural Workspace",
+    "invoiceNumber": "INV-2024-002",
+    "issueDate": "2024-02-08",
+    "dueDate": "2024-03-08",
+    "lineItems": [
+      {
+        "id": "li_03",
+        "description": "Interactive Playground UI Wireframes & Prototyping",
+        "qty": 1,
+        "rate": 14000,
+        "amount": 14000
+      },
+      {
+        "id": "li_04",
+        "description": "Frontend Engineering (Next.js App Router + Tailwind)",
+        "qty": 1,
+        "rate": 14000,
+        "amount": 14000
+      }
+    ],
+    "subtotal": 28000,
+    "taxRate": 0,
+    "taxAmount": 0,
+    "total": 28000,
+    "status": "Paid",
+    "paidAt": "2024-02-28",
+    "notes": "Milestone 1 & 2 compensation."
+  },
+  {
+    "id": "inv_03",
+    "clientId": "cli_03",
+    "clientName": "Dr. Rachel Sterling",
+    "clientCompany": "Synthesis Health",
+    "clientEmail": "rachel@synthesishealth.com",
+    "projectId": "prj_04",
+    "projectName": "Synthesis Clinical Telemetry Portal",
+    "invoiceNumber": "INV-2024-003",
+    "issueDate": "2024-02-25",
+    "dueDate": "2024-03-25",
+    "lineItems": [
+      {
+        "id": "li_05",
+        "description": "Clinical Telemetry Dashboard UI & HIPAA Flow Audit",
+        "qty": 1,
+        "rate": 22000,
+        "amount": 22000
+      },
+      {
+        "id": "li_06",
+        "description": "Patient Onboarding Telemetry Prototype & Usability Testing",
+        "qty": 1,
+        "rate": 20000,
+        "amount": 20000
+      }
+    ],
+    "subtotal": 42000,
+    "taxRate": 0,
+    "taxAmount": 0,
+    "total": 42000,
+    "status": "Sent",
+    "notes": "Net 30 terms. Electronic payment details enclosed."
+  },
+  {
+    "id": "inv_04",
+    "clientId": "cli_06",
+    "clientName": "Elena Rostova",
+    "clientCompany": "Vektor Capital",
+    "clientEmail": "elena@vektorcap.vc",
+    "projectId": "prj_02",
+    "projectName": "Vektor LP Dashboard & Portal",
+    "invoiceNumber": "INV-2024-004",
+    "issueDate": "2024-03-02",
+    "dueDate": "2024-04-02",
+    "lineItems": [
+      {
+        "id": "li_07",
+        "description": "LP Portal Discovery & Information Architecture Sprint",
+        "qty": 1,
+        "rate": 9000,
+        "amount": 9000
+      },
+      {
+        "id": "li_08",
+        "description": "Quarterly Reporting Design Templates (Figma + Tokens)",
+        "qty": 1,
+        "rate": 9000,
+        "amount": 9000
+      }
+    ],
+    "subtotal": 18000,
+    "taxRate": 0,
+    "taxAmount": 0,
+    "total": 18000,
+    "status": "Draft",
+    "notes": "Draft for initial phase retainer."
+  },
+  {
+    "id": "inv_05",
+    "clientId": "cli_05",
+    "clientName": "Marcus Kane",
+    "clientCompany": "Prism Robotics",
+    "clientEmail": "marcus@prismrobotics.tech",
+    "projectId": "prj_06",
+    "projectName": "Prism Fleet Telemetry Interface",
+    "invoiceNumber": "INV-2023-018",
+    "issueDate": "2023-11-01",
+    "dueDate": "2023-12-01",
+    "lineItems": [
+      {
+        "id": "li_09",
+        "description": "Fleet Telemetry Control Center (Full Phase Delivery)",
+        "qty": 1,
+        "rate": 32000,
+        "amount": 32000
+      }
+    ],
+    "subtotal": 32000,
+    "taxRate": 0,
+    "taxAmount": 0,
+    "total": 32000,
+    "status": "Paid",
+    "paidAt": "2023-11-28",
+    "notes": "Final invoice for project completion."
+  },
+  {
+    "id": "inv_06",
+    "clientId": "cli_01",
+    "clientName": "Sarah Jenkins",
+    "clientCompany": "Aether Systems",
+    "clientEmail": "sarah.j@aethersystems.io",
+    "projectId": "prj_05",
+    "projectName": "Aether Cloud Design System v2",
+    "invoiceNumber": "INV-2024-005",
+    "issueDate": "2024-01-05",
+    "dueDate": "2024-02-05",
+    "lineItems": [
+      {
+        "id": "li_10",
+        "description": "Design Audit & Legacy Component Inventory",
+        "qty": 1,
+        "rate": 19000,
+        "amount": 19000
+      }
+    ],
+    "subtotal": 19000,
+    "taxRate": 0,
+    "taxAmount": 0,
+    "total": 19000,
+    "status": "Overdue",
+    "notes": "Follow-up reminder sent. Second notice."
+  }
+]
